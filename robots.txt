@@ -20,3 +20,5 @@ Allow: /
 Sitemap: https://drrtw2000-coder.github.io/sitemap.xml
 Sitemap: https://drrtw2000-coder.github.io/nonpagebench-store/sitemap.xml
 Sitemap: https://drrtw2000-coder.github.io/verified-build-clearinghouse/sitemap.xml
+Sitemap: https://drrtw2000-coder.github.io/workflow-vault-preview/sitemap.xml
+Sitemap: https://drrtw2000-coder.github.io/local-trade-quote-preview/sitemap.xml
