@@ -22,6 +22,8 @@ Public request tracker: https://github.com/drrtw2000-coder/nonpagebench-store/is
 https://drrtw2000-coder.github.io/verified-build-clearinghouse/
 Request via the public issue tracker first (never include secrets or private code). Agree written acceptance criteria; a tested sandbox artifact is built at $0 upfront; pay only after accepting it. No public checkout link is shown on the page; private Polar checkout links are issued only after written acceptance. Tiers: $249 Verified Build, $299 Repo Agent Hardening PR, $499 Workers + Polar Micro-App.
 
+Worked internal specimen (NOT A CLIENT ORDER): https://drrtw2000-coder.github.io/verified-build-clearinghouse/specimen-249.html — Webhook HMAC Verifier, 7 files, 12/12 tests pass, real 8,739-byte ZIP + SHA-256 manifest, showing the $249 handover standard.
+
 ## Honest limits
 - No customers, reviews, ratings, install counts or revenue results exist yet; none are claimed.
 - No income, outcome, uptime or security-certification guarantees.
